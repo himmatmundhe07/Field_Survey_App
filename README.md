@@ -81,8 +81,7 @@ A persistent record of all completed work.
 ## 🗺️ App Architecture & Workflow
 
 <div align="center">
-  <img src="<img width="2720" height="2240" alt="field_survey_app_user_flow" src="https://github.com/user-attachments/assets/1b1bb4c8-0e4c-4a64-8d9f-7e1d6d62335e" />
-" alt="App Workflow" />
+  <img src="https://github.com/user-attachments/assets/1b1bb4c8-0e4c-4a64-8d9f-7e1d6d62335e" alt="App Workflow" width="800" />
 </div>
 
 > **End of a Session:** There's no hard "end" state. It's a continuous loop of `Dashboard → Create → Capture evidence → Preview → Submit → Dashboard`, with History acting as the persistent system of record.
